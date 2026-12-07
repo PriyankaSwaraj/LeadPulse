@@ -1,0 +1,24 @@
+{
+  "dataset": "UCI Bank Marketing, bank-full (real)",
+  "rows": 45211,
+  "features_used": 50,
+  "excluded": [
+    "duration (leakage)"
+  ],
+  "positive_rate": 0.117,
+  "split": "stratified 70/10/20 train/validation/test",
+  "test": {
+    "roc_auc": 0.8059,
+    "pr_auc": 0.4591,
+    "threshold_from_validation_f1": 0.22,
+    "precision_at_threshold": 0.483,
+    "recall_at_threshold": 0.509,
+    "top_decile_conversion_rate": 0.513,
+    "top_decile_lift_vs_average": 4.39
+  },
+  "baselines_test_roc_auc": {
+    "logistic_regression": 0.7694,
+    "random_forest": 0.7972,
+    "xgboost": 0.8059
+  }
+}

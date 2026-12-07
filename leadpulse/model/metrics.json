@@ -1,0 +1,43 @@
+{
+  "model_version": "v1.0",
+  "algorithm": "XGBoost (gradient-boosted trees)",
+  "explanations": "TreeSHAP via XGBoost pred_contribs",
+  "trained_on": "SIMULATED leads (ml/simulate.py), not real customers",
+  "trained_at": "2026-11-24",
+  "xgboost_version": "3.4.1",
+  "rows": {
+    "total": 24000,
+    "train": 16799,
+    "validation": 3601,
+    "test": 3600
+  },
+  "conversion_rate": 0.315,
+  "best_iteration": 117,
+  "test": {
+    "roc_auc": 0.77,
+    "pr_auc": 0.62,
+    "brier": 0.1713,
+    "hot_precision_score_ge_70": 0.796,
+    "hot_recall": 0.145,
+    "recall_warm_and_hot_score_ge_40": 0.578,
+    "tiers": {
+      "hot": {
+        "leads": 206,
+        "actual_conversion_rate": 0.796
+      },
+      "warm": {
+        "leads": 913,
+        "actual_conversion_rate": 0.537
+      },
+      "cold": {
+        "leads": 2481,
+        "actual_conversion_rate": 0.193
+      }
+    }
+  },
+  "baselines_test_roc_auc": {
+    "logistic_regression": 0.7699,
+    "random_forest": 0.754,
+    "xgboost": 0.77
+  }
+}
