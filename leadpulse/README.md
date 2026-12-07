@@ -55,6 +55,3 @@ This is real evidence that XGBoost helps on real conversion data. It is a bank d
     frontend/  React + Vite source. `npm install`, then `npm run dev` (proxies /api to :8000) or `npm run build:api`
     tests/     API tests and end-to-end browser tests
 
-## Not done yet
-No login, no database: leads you add live in the browser tab only. The Node.js/MySQL backend, JWT auth, alerts and CSV
-import from the design are still to do. Retrain with `python ml/train.py` after changing data (needs requirements-train.txt).
